@@ -8,6 +8,7 @@ gate's 1-280 range) to /output/entry.txt.
 import os
 from pathlib import Path
 
+# Second-pass note: all 14 public notes appear; the proportions sum to a 20% EDP.
 RECIPE = (
     "Madam Moiselle: 20% oils in alcohol. "
     "Top 25%: orange, mandarin, bergamot, orange blossom. "
